@@ -14,7 +14,6 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ## PROCEDURE
 1. Open Fusion 360, create a New Design, and set the document units to mm.  
 2. Open create sketch 
-<img width="729" height="611" alt="Screenshot 2026-11-26 063007" src="https://github.com/user-attachments/assets/b93c1786-f0d9-4d5e-a7c8-d773e8eb3d77" /
 
 3. Draw a circle with diameter 40mm reference point origin and using circular pattern. Draw a 6 circle with radius 6mm reference point is center point of the circle 
 
@@ -23,6 +22,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 4. Use modify- in that use trim option to remove unwanted sketch. Used to remove overlapping or unwanted line segments up to the nearest intersection. You can launch it from modify or by pressing ”T” 
 
 <img width="652" height="266" alt="Screenshot 2026-11-26 063209" src="https://github.com/user-attachments/assets/f60d500a-625f-44ef-bf6a-9bc8ed6062c2" />
+
 ->Select the tool: Go to the top toolbar and click Create > Mirror (or press S to search for "mirror").
 ->Choose objects: In the dialog box, click Objects and select the sketch lines or curves you want to copy.  
 >-Choose mirror line: Click Mirror Line in the dialog box, then select a sketch line or construction line to mirror across.
